@@ -26,7 +26,7 @@ This project showcases my skills, projects, and experience as a developer.
 * HTML
 * CSS
 * JavaScript
-* (Add React / Vite / Next.js if used)
+* Vite 
 
 ---
 
